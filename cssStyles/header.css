@@ -1,0 +1,93 @@
+@font-face {
+    font-family: 'MyPhoneFont';
+    src: url('../fonts/Oswald-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+header {
+    width: 100%;
+    background-color: #F3E9DC;
+    padding: 20px 0;
+}
+
+header .container-980 {
+    width: 980px;
+    margin: 0 auto;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-block {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-block img {
+    display: block;
+}
+
+.company-name h1 {
+    margin: 0;
+    color: #5E3023;
+    text-transform: uppercase;
+    line-height: 1.1;
+}
+
+.company-name p {
+    margin: 0;
+    color: #895737;
+}
+
+.header-contacts {
+    text-align: right;
+    margin-left: auto;
+}
+
+.phones p {
+    font-family: 'MyPhoneFont', sans-serif;
+    font-size: 18px;
+    margin: 2px 0;
+    color: #444;
+}
+
+.feedback-link {
+    color: #895737;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px dashed #895737;
+}
+
+.feedback-link:hover {
+    color: #5E3023;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer {
+    margin-top: auto;
+}
+
+@media (max-width: 1000px) {
+    header .container-980 {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .header-contacts {
+        text-align: center;
+        margin-left: 0;
+    }
+}

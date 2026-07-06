@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Crust & Cream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="cssStyles/header.css">
+  <link rel="stylesheet" href="cssStyles/content.css">
+  <link rel="stylesheet" href="cssStyles/navbar.css">
+  <link rel="stylesheet" href="cssStyles/feedback.css">
+  <link rel="stylesheet" href="cssStyles/text-block.css">
+  <link rel="stylesheet" href="cssStyles/footer.css">
+</head>
+<body>
+
+<header>
+  <div class="container-980">
+    <div class="logo-block">
+      <img src="https://img.icons8.com/?size=100&id=36769&format=png&color=000000" alt="Logo" width="80" height="80">
+      <div class="company-name">
+        <h1>Elite Crust & Cream</h1>
+        <p>найкраща випічка і десерти у місті</p>
+      </div>
+    </div>
+    <div class="header-contacts">
+      <div class="phones">
+        <p>+38 (044) 123-45-67</p>
+        <p>+38 (044) 765-43-21</p>
+      </div>
+      <a href="#" class="feedback-link" id="open-feedback">Зворотний зв'язок</a>
+    </div>
+  </div>
+</header>
+
+<nav class="main-menu">
+  <div class="container-980">
+    <ul>
+      <li><a href="index.html">Головна</a></li>
+      <li style="color: #895737;">|</li>
+      <li><a href="menu.html">Меню</a></li>
+      <li style="color: #895737;">|</li>
+      <li><a href="delivery.html">Доставка та оплата</a></li>
+      <li style="color: #895737;">|</li>
+      <li><a href="#">Контакти</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="content-wrapper container-980">
+  <section class="text-content">
+    <h2>Доставка та оплата</h2>
+    <p>Ми дбаємо про те, щоб ви отримували лише найсвіжіші десерти. Elite Crust & Cream здійснює доставку замовлень щодня.</p>
+
+    <div class="info-sections">
+      <h3>Як зробити замовлення:</h3>
+      <p>Перейдіть до нашого <b><a href="menu.html">Меню</a></b>, оберіть улюблені солодощі та натисніть на іконку кошика. Після цього наш менеджер зателефонує вам для підтвердження деталей.</p>
+
+      <h3>Варіанти отримання:</h3>
+      <ul>
+        <li><b>Кур'єрська доставка:</b> здійснюється протягом 2-х годин після випікання. Вартість по місту — 60 грн. При замовленні від 500 грн — <b>безкоштовно</b>.</li>
+        <li><b>Самовивіз (Бронювання):</b> ви можете забронювати десерти на сайті та забрати їх самостійно з нашої пекарні за адресою: вул. Солодка, 15.</li>
+      </ul>
+
+      <h3>Способи оплати:</h3>
+      <ul>
+        <li>Готівкою або карткою при отриманні (кур'єру або в пекарні).</li>
+        <li>Онлайн-оплата на сайті через захищені онлайн-платежі.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container-980">
+    <div class="footer-info">
+      <p>© 2026 "Elite Crust & Cream"</p>
+      <p>info@bakery.ua</p>
+    </div>
+
+    <nav class="footer-menu">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="menu.html">Меню</a></li>
+        <li><a href="delivery.html">Доставка та оплата</a></li>
+        <li><a href="#">Контакти</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-contacts">
+      <img src="https://img.icons8.com/?size=100&id=36769&format=png&color=000000" alt="Logo" class="footer-logo">
+      <div class="contact-details">
+        <p>м. Київ, вул. Солодка, 15</p>
+        <p>+38 (044) 123-45-67</p>
+        <p>+38 (044) 765-43-21</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="feedback-overlay" id="feedback-modal">
+  <div class="feedback-modal">
+    <button class="close-btn" id="close-feedback">×</button>
+    <h2>ЗВОРОТНИЙ ЗВ'ЯЗОК</h2>
+
+    <form class="feedback-form">
+      <div class="form-group">
+        <label>Ваше ім'я *</label>
+        <input type="text" placeholder="Введіть ім'я" required>
+      </div>
+
+      <div class="form-group">
+        <label>Телефон *</label>
+        <input type="tel" placeholder="+38 (0__) ___-__-__" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" placeholder="Введіть ваш email" required>
+      </div>
+
+      <div class="form-group">
+        <label>Повідомлення</label>
+        <textarea placeholder="Ваш коментар..."></textarea>
+      </div>
+
+      <button type="submit" class="send-btn">НАДІСЛАТИ</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+.text-content {
+    grid-column: 1 / -1;
+    line-height: 22px;
+    color: #5E3023;
+    padding: 20px;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.text-content h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.text-content h3 {
+    margin-top: 20px;
+}
+
+.text-content ul {
+    margin-top: 10px;
+    margin-left: 0;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+.text-content a {
+    color: #895737;
+    text-decoration: none;
+}
+
+.text-content a:hover {
+    color: #5E3023;
+    text-decoration: underline;
+}
+
+.breadcrumbs {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.breadcrumbs a {
+    color: #895737;
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    color: #C08552;
+    text-decoration: underline;
+}

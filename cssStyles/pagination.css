@@ -1,0 +1,23 @@
+.pagination-wrapper {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.pagination {
+    display: flex;
+    gap: 10px;
+}
+
+.pagination a {
+    text-decoration: none;
+    color: #5E3023;
+    padding: 8px 16px;
+    border: 1px solid #C08552;
+    border-radius: 4px;
+}
+
+.pagination a.active {
+    background-color: #C08552;
+    color: white;
+}

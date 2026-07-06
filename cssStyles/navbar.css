@@ -1,0 +1,45 @@
+.main-menu {
+    width: 100%;
+    background-color: #5E3023;
+}
+
+.main-menu .container-980 {
+    width: 980px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.main-menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    margin: 0;
+}
+
+.main-menu ul li a {
+    color: #F3E9DC;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+.main-menu ul li a:hover {
+    color: #C08552;
+}
+
+@media (max-width: 1000px) {
+    .main-menu .container-980 {
+        padding: 0;
+    }
+
+    .main-menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px 0;
+    }
+
+    .main-menu ul li {
+        margin: 5px 0;
+    }
+}
